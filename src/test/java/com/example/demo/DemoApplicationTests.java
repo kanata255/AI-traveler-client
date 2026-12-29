@@ -1,7 +1,7 @@
 package com.example.demo;
 
 import com.baomidou.mybatisplus.core.toolkit.Assert;
-import com.example.demo.enticy.User;
+import com.example.demo.entity.User;
 import com.example.demo.mapper.UserMapper;
 import com.example.demo.service.UserService;
 import jakarta.annotation.Resource;

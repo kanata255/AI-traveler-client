@@ -1,7 +1,7 @@
 package com.example.demo.mapper;
 
 import com.baomidou.mybatisplus.core.mapper.BaseMapper;
-import com.example.demo.enticy.PlanTrip;
+import com.example.demo.entity.PlanTrip;
 import org.apache.ibatis.annotations.Mapper;
 
 @Mapper

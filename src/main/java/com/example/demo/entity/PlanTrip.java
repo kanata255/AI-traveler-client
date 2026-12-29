@@ -1,4 +1,5 @@
-package com.example.demo.enticy;
+package com.example.demo.entity;
+
 import com.baomidou.mybatisplus.annotation.FieldFill;
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableField;
@@ -9,24 +10,37 @@ import lombok.Data;
 
 import java.time.LocalDateTime;
 
-
 @Data
-@TableName("`user`")
-public class User {
+@TableName("t_plan_trip")
+public class PlanTrip {
+
     @TableId(type = IdType.AUTO)
     private Long id;
-    private String name;
-    private Integer age;
-    private String email;
-    private String phone;
-    private String password;
-    private Integer status;
-    // 映射数据库中的字段，什么时候进行填充
-    @TableField(value = "create_time",fill = FieldFill.INSERT)
-    // 返回时间格式化
+
+    @TableField("user_id")
+    private Long userId;
+
+    @TableField("plan_task_id")
+    private String planTaskId;
+
+    private String title;
+
+    private String destination;
+
+    @TableField("start_date")
+    private String startDate;
+
+    @TableField("end_date")
+    private String endDate;
+
+    @TableField("trip_json")
+    private String tripJson;
+
+    @TableField(value = "create_time", fill = FieldFill.INSERT)
     @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime createTime;
-    @TableField(value = "update_time",fill = FieldFill.UPDATE)
+
+    @TableField(value = "update_time", fill = FieldFill.UPDATE)
     @JsonFormat(pattern = "yyyy-MM-dd HH:mm:ss")
     private LocalDateTime updateTime;
 }

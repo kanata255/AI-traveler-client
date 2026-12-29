@@ -5,7 +5,7 @@ import com.baomidou.mybatisplus.core.conditions.query.LambdaQueryWrapper;
 import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import cn.dev33.satoken.stp.StpUtil;
 import com.example.demo.common.BizException;
-import com.example.demo.enticy.PlanTrip;
+import com.example.demo.entity.PlanTrip;
 import com.example.demo.mapper.PlanTripMapper;
 import com.example.demo.plan.dto.SavePlanTripRequest;
 import com.example.demo.vo.PlanTripVO;

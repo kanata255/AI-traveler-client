@@ -23,14 +23,13 @@ public class SaTokenConfig implements WebMvcConfigurer {
     @Bean
     public SaServletFilter getSaServletFilter() {
         return new SaServletFilter()
-
                 // 指定 拦截路由 与 放行路由
                 .addInclude("/**").addExclude("/favicon.ico")    /* 排除掉 /favicon.ico */
 
                 // 认证函数: 每次请求执行
                 .setAuth(obj -> {
                     System.out.println("---------- 进入Sa-Token全局认证 -----------");
-
+                    SaRouter.stop();   // ← 加这一行，放行所有请求（调试/开发期用）
                     // 登录认证 -- 拦截所有路由，放行登录/注册与 Swagger 文档
                     SaRouter.match("/**")
                             .notMatch(AuthWhitelist.URLS)

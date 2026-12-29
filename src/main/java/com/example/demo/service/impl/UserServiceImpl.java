@@ -7,7 +7,7 @@ import com.baomidou.mybatisplus.spring.service.impl.ServiceImpl;
 import com.example.demo.common.BizException;
 import com.example.demo.dto.LoginDTO;
 import com.example.demo.dto.RegisterDTO;
-import com.example.demo.enticy.User;
+import com.example.demo.entity.User;
 import com.example.demo.mapper.UserMapper;
 import com.example.demo.service.UserService;
 import com.example.demo.utils.RedisUtils;

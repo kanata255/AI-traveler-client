@@ -1,7 +1,8 @@
-package com.example.demo.plan;
+package com.example.demo.controller;
 
 import cn.dev33.satoken.annotation.SaCheckLogin;
 import com.example.demo.common.Result;
+import com.example.demo.plan.PlanTripService;
 import com.example.demo.plan.dto.SavePlanTripRequest;
 import com.example.demo.vo.PlanTripVO;
 import io.swagger.v3.oas.annotations.Operation;
